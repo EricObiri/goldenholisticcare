@@ -170,7 +170,7 @@ p { margin: 0 0 1em; }
   transition: opacity 1.4s ease, transform 7s ease-out;
 }
 .hero-slide.active { opacity: 1; transform: scale(1); }
-.hero.slideshow::after { background: rgba(128, 20, 58, .74); }
+.hero.slideshow::after { background: linear-gradient(180deg, rgba(128, 20, 58, .76) 0%, rgba(128, 20, 58, .74) 40%, rgba(36, 87, 230, .8) 75%, rgba(36, 87, 230, .82) 100%); }
 .hero-dots { position: absolute; left: 0; right: 0; bottom: 150px; display: flex; justify-content: center; gap: 10px; z-index: 2; }
 .hero-dots button {
   width: 12px; height: 12px; border-radius: 50%; padding: 0; cursor: pointer;
