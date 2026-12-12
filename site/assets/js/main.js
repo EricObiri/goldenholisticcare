@@ -34,6 +34,25 @@
     update();
   }
 
+  // Hero slideshow
+  var slides = Array.prototype.slice.call(document.querySelectorAll(".hero-slide"));
+  var dots = Array.prototype.slice.call(document.querySelectorAll(".hero-dots button"));
+  if (slides.length > 1) {
+    var current = 0, timer = null;
+    var show = function (i) {
+      slides[current].classList.remove("active");
+      if (dots[current]) dots[current].removeAttribute("aria-current");
+      current = (i + slides.length) % slides.length;
+      slides[current].classList.add("active");
+      if (dots[current]) dots[current].setAttribute("aria-current", "true");
+    };
+    var start = function () { timer = window.setInterval(function () { show(current + 1); }, 6000); };
+    dots.forEach(function (d, i) {
+      d.addEventListener("click", function () { window.clearInterval(timer); show(i); start(); });
+    });
+    start();
+  }
+
   // Reveal on scroll
   var reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !reduceMotion) {
