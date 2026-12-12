@@ -1,0 +1,21 @@
+[
+  { "source": "/our-services", "target": "/services.html", "status": "301" },
+  { "source": "/our-services/", "target": "/services.html", "status": "301" },
+  { "source": "/send-us-a-message", "target": "/contact.html", "status": "301" },
+  { "source": "/send-us-a-message/", "target": "/contact.html", "status": "301" },
+  { "source": "/about-us", "target": "/about.html", "status": "301" },
+  { "source": "/about-us/", "target": "/about.html", "status": "301" },
+  { "source": "/philosophy-mission", "target": "/about.html#mission", "status": "301" },
+  { "source": "/philosophy-mission/", "target": "/about.html#mission", "status": "301" },
+  { "source": "/appointments", "target": "/appointments.html", "status": "301" },
+  { "source": "/appointments/", "target": "/appointments.html", "status": "301" },
+  { "source": "/pricing", "target": "/appointments.html", "status": "302" },
+  { "source": "/pricing/", "target": "/appointments.html", "status": "302" },
+  { "source": "/about", "target": "/about.html", "status": "200" },
+  { "source": "/services", "target": "/services.html", "status": "200" },
+  { "source": "/contact", "target": "/contact.html", "status": "200" },
+  { "source": "/wp-admin/<*>", "target": "/404.html", "status": "404" },
+  { "source": "/wp-login.php", "target": "/404.html", "status": "404" },
+  { "source": "/xmlrpc.php", "target": "/404.html", "status": "404" },
+  { "source": "/<*>", "target": "/404.html", "status": "404-200" }
+]
